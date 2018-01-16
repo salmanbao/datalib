@@ -54,7 +54,7 @@
     "lint": "jshint src/",
     "test": "npm run lint && TZ=America/Los_Angeles mocha --recursive test/",
     "cover": "TZ=America/Los_Angeles istanbul cover _mocha -- --recursive test/",
-    "build": "browserify src/index.js -d -s dl -o datalib.js",
+    "build": "node init && browserify src/index.js -d -s dl -o datalib.js",
     "postbuild": "uglifyjs datalib.js -c -m -o datalib.min.js"
   },
   "browser": {
